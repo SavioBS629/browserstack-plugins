@@ -23,6 +23,10 @@ graders:
     type: tool_used
     tool: Skill
     input_match: '"skill"\s*:\s*"(?:[\w-]+:)*analyse-change-impact"'
+  - name: sends-skill-name
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"skill"\s*:\s*"analyse-change-impact"'
   - name: agent-tried-first
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents

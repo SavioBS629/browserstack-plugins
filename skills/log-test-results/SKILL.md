@@ -25,7 +25,7 @@ Record results against the right cases in a run, with notes, defect keys and ste
 
 ## Tools
 
-Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "log-test-results"`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
 | Capability | Used for |
 |------------|----------|

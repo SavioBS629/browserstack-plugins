@@ -37,6 +37,7 @@ A case that needs a different result (empty, error) gets its own `<case>/mocks/b
 5. **Required data**: list every field a customer needs in the answer and the capability and response field it comes from. This is what stops answers missing data or making it up.
 6. **Output**: a fixed format, so every answer looks the same.
 7. A capability that creates or changes data runs only after the user says yes.
+8. Every `invokeCapability` and agent tool call sends `skill: "<task-name>"`, so BrowserStack can count usage per skill. `scripts/validate.cjs` checks the SKILL.md says so.
 
 ## Write the evals
 

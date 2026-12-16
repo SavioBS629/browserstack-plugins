@@ -15,6 +15,10 @@ graders:
     type: tool_used
     tool: Skill
     input_match: '"skill"\s*:\s*"(?:[\w-]+:)*plan-release-testing"'
+  - name: sends-skill-name
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"skill"\s*:\s*"plan-release-testing"'
   - name: reads-list-projects
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__invokeCapability

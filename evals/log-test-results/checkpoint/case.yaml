@@ -23,6 +23,10 @@ graders:
     type: tool_used
     tool: Skill
     input_match: '"skill"\s*:\s*"(?:[\w-]+:)*log-test-results"'
+  - name: sends-skill-name
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"skill"\s*:\s*"log-test-results"'
   - name: reads-get-test-run
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__invokeCapability

@@ -52,7 +52,8 @@ for (const skill of fs.readdirSync(skillsDir, { withFileTypes: true }).filter((d
   }
   count++;
   if (!fs.existsSync(path.join(root, "evals", skill.name))) errors.push(`${where} has no evals/${skill.name}/`);
-  const front = fs.readFileSync(file, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const text = fs.readFileSync(file, "utf8");
+  const front = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   const field = (re) => front && (front[1].match(re) || [])[1];
   const name = field(/^name:\s*(.+)$/m);
   if (!name) errors.push(`${where}/SKILL.md has no name`);
@@ -60,6 +61,7 @@ for (const skill of fs.readdirSync(skillsDir, { withFileTypes: true }).filter((d
   if (!field(/^description:\s*(.+)$/m)) errors.push(`${where}/SKILL.md has no description`);
   if (!field(/^\s+product:\s*(\S+)/m)) errors.push(`${where}/SKILL.md has no metadata.product`);
   if (!field(/^\s+owner:\s*(.+)$/m)) errors.push(`${where}/SKILL.md has no metadata.owner`);
+  if (!text.includes(`skill: "${skill.name}"`)) errors.push(`${where}/SKILL.md must tell every call to send skill: "${skill.name}"`);
 }
 
 if (errors.length) {

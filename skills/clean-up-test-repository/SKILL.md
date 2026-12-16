@@ -24,7 +24,7 @@ Give the user a healthier repository: duplicates resolved, weak cases rewritten,
 
 ## Tools
 
-Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "clean-up-test-repository"`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
 | Capability | Used for |
 |------------|----------|
@@ -44,7 +44,7 @@ Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capabili
 
 For every write: show what will change, ask "Go ahead?", and only after a yes resend with `user_permission: "granted"` and a one-line `change_summary`. Writes are one case per call, so confirm at most 20 cases per "Go ahead?"; for more, show and confirm the next batch. If a capability name is unknown, call `listProducts` with the user's request, then `searchCapability` in `tm`, and use the closest match. Don't guess a name.
 
-**AI agents.** Call `testManagementAIAgents` with `agent` and `query`. When a result has a `next_step`, make that call with the params it gives (`run_id`, `conversation_id`, `perm_id`). A result with `status: "running"` is not an answer yet: keep following its `next_step` until it finishes, at most 6 calls; if it is still running, say so and use the step's fallback. If the agent asks for something the user already gave (such as the requirement or criteria), send that as `answers`; ask the user only for what is new, and send their reply as `answers`. If it asks to save, show what it will save and send the user's own answer as `decision: "allow"` or `"deny"`. On an entitlement or not-enabled error, use the step's fallback.
+**AI agents.** Call `testManagementAIAgents` with `agent`, `query` and `skill: "clean-up-test-repository"`. When a result has a `next_step`, make that call with the params it gives (`run_id`, `conversation_id`, `perm_id`). A result with `status: "running"` is not an answer yet: keep following its `next_step` until it finishes, at most 6 calls; if it is still running, say so and use the step's fallback. If the agent asks for something the user already gave (such as the requirement or criteria), send that as `answers`; ask the user only for what is new, and send their reply as `answers`. If it asks to save, show what it will save and send the user's own answer as `decision: "allow"` or `"deny"`. On an entitlement or not-enabled error, use the step's fallback.
 
 ## Inputs
 

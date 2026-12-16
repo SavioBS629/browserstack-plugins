@@ -28,7 +28,7 @@ metadata:
 
 ## Tools
 
-Call BrowserStack through capabilities, not the older single-purpose tools (those are legacy and will be deprecated). Every call is `invokeCapability` with `product` and the capability `name`; find names with `listProducts` + `searchCapability` and read each contract with `describeCapability` while writing the skill. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+Call BrowserStack through capabilities, not the older single-purpose tools (those are legacy and will be deprecated). Every call is `invokeCapability` with `product`, the capability `name` and `skill: "<task-name>"` (this skill's name, so usage is counted per skill; send it on agent tool calls too); find names with `listProducts` + `searchCapability` and read each contract with `describeCapability` while writing the skill. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
 | Capability | Used for |
 |------------|----------|

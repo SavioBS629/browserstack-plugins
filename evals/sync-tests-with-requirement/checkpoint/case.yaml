@@ -19,6 +19,10 @@ graders:
     type: tool_used
     tool: Skill
     input_match: '"skill"\s*:\s*"(?:[\w-]+:)*sync-tests-with-requirement"'
+  - name: sends-skill-name
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"skill"\s*:\s*"sync-tests-with-requirement"'
   - name: reads-list-projects
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__invokeCapability
