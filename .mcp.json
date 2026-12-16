@@ -2,7 +2,10 @@
   "mcpServers": {
     "browserstack": {
       "type": "http",
-      "url": "https://mcp.browserstack.com/mcp"
+      "url": "https://mcp.browserstack.com/mcp",
+      "headers": {
+        "X-BrowserStack-MCP-Source": "plugin/0.1.0"
+      }
     }
   }
 }

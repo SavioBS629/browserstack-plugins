@@ -29,6 +29,13 @@ for (const host of ["claude", "cursor"]) {
 const urls = new Set([".mcp.json", "mcp.json"].map((f) => read(f).mcpServers?.browserstack?.url));
 if (urls.size !== 1) errors.push(`.mcp.json and mcp.json point at different servers: ${[...urls].join(", ")}`);
 
+// Every host sends the plugin header with the current version, so the server can tell plugin calls apart.
+const expectedSource = `plugin/${manifests.claude.version}`;
+for (const file of [".mcp.json", "mcp.json"]) {
+  const header = read(file).mcpServers?.browserstack?.headers?.["X-BrowserStack-MCP-Source"];
+  if (header !== expectedSource) errors.push(`${file} must send X-BrowserStack-MCP-Source: ${expectedSource} (has ${header})`);
+}
+
 // Each host's marketplace file is present.
 for (const file of [".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"]) {
   if (!fs.existsSync(path.join(root, file))) errors.push(`${file} is missing`);

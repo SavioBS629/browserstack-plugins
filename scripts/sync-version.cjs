@@ -17,3 +17,12 @@ for (const file of [".claude-plugin/plugin.json", ".cursor-plugin/plugin.json", 
   fs.writeFileSync(full, JSON.stringify(json, null, 2) + "\n");
   console.log(`${file} -> ${version}`);
 }
+
+// The MCP configs tell the server which plugin release is calling.
+for (const file of [".mcp.json", "mcp.json"]) {
+  const full = path.join(root, file);
+  const json = JSON.parse(fs.readFileSync(full, "utf8"));
+  json.mcpServers.browserstack.headers = { "X-BrowserStack-MCP-Source": `plugin/${version}` };
+  fs.writeFileSync(full, JSON.stringify(json, null, 2) + "\n");
+  console.log(`${file} header -> plugin/${version}`);
+}
