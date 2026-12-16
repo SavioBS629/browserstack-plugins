@@ -1,0 +1,341 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "test_runs": [
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:58:55.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822683",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822683",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822683/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822683"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:53:39.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822603",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822603",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822603/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822603"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:51:55.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822574",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822574",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822574/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822574"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:48:21.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822523",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822523",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822523/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822523"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:47:15.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822514",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822514",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822514/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822514"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:41:14.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822429",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822429",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822429/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822429"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:39:09.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822407",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822407",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822407/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822407"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:38:35.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822396",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822396",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822396/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822396"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:37:46.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822380",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822380",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822380/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822380"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:36:52.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822355",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822355",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822355/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822355"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:36:05.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822341",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822341",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822341/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822341"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:35:17.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822331",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822331",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822331/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822331"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:34:03.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822298",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822298",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822298/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822298"
+        }
+      },
+      {
+        "active_state": "active",
+        "run_state": "new_run",
+        "created_at": "2026-12-07T11:27:50.000Z",
+        "updated_at": "2026-12-07T12:05:07.000Z",
+        "description": "",
+        "identifier": "TR-6822195",
+        "name": "StackDemo Login & Checkout - Playwright TestNG",
+        "assignee": "qa.user1@example.com",
+        "project_id": "PR-184335",
+        "tags": [],
+        "configurations": [],
+        "filter_test_cases": {
+          "is_dynamic": false
+        },
+        "links": {
+          "self": "/api/v2/projects/PR-184335/test-runs/TR-6822195",
+          "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822195/test-cases"
+        },
+        "urls": {
+          "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195"
+        }
+      }
+    ],
+    "info": {
+      "page": 1,
+      "page_size": 30,
+      "count": 14,
+      "prev": null,
+      "next": null
+    }
+  }
+}

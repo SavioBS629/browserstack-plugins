@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: hands-off
+description: Optional, for skills with a Hand-off section. A follow-up request goes to the other skill, not this one.
+tags: [<task-name>, routing]
+execution:
+  max_turns: 10
+  allowed_tools: [Skill]
+  prompt: <a request for the next task>
+graders:
+  - name: other-skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?<other-skill>"'
+  - name: this-skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?<task-name>"'
+    min: 0
+    max: 0
+    arm: both

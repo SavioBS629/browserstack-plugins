@@ -1,0 +1,14 @@
+{
+  "name": "browserstack",
+  "owner": { "name": "BrowserStack", "email": "support@browserstack.com" },
+  "interface": { "displayName": "BrowserStack" },
+  "plugins": [
+    {
+      "name": "browserstack",
+      "source": "./",
+      "license": "AGPL-3.0-only",
+      "category": "testing",
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"_rename_to": "<capability_name>.json, one file per capability the skill invokes",
+ "_paste": "the REAL invokeCapability result for this capability, captured from a test account; remove customer data and secrets",
+ "ok": true, "completed": true, "http_response": {"status": 200}, "body": {}}

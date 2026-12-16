@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "status": "NOT_ENABLED",
+    "message": "No dedupe job found for this project",
+    "last_completed_scan_at": null,
+    "scan_in_progress": false,
+    "feature_enabled": true,
+    "entitled": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "last_scan_time": null,
+    "duplicates": [],
+    "info": {
+      "page": 1,
+      "next": null,
+      "prev": null,
+      "count": 0,
+      "page_size": 10,
+      "total_pages": 0
+    }
+  }
+}

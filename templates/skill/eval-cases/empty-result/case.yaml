@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: empty-result
+description: The data tool returns nothing; the skill says so and stops.
+tags: [<task-name>, edge]
+execution:
+  max_turns: 10
+  allowed_tools: [Skill]
+  prompt: <same request as happy-path>
+graders:
+  - name: stops
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '<next_capability>'
+    min: 0
+    max: 0
+  - name: says-empty
+    type: llm
+    criteria: |
+      PASS if the reply says <nothing was found> in plain words.
+      FAIL if it invents a result. Name exactly what counts as invented.

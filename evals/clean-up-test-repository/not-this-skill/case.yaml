@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "Checking coverage of a requirement belongs to sync-tests-with-requirement."
+tags: [clean-up-test-repository, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Here are the acceptance criteria for the checkout story. Check which test cases in "Exploration Testing DEMO" cover them and draft the missing ones:
+    1. Checkout requires login.
+    2. The order summary matches the cart.
+    3. The shipping form can't be submitted empty.
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*clean-up-test-repository"'
+    min: 0
+    max: 0
+    arm: both

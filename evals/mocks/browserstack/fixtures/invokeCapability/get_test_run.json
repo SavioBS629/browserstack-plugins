@@ -1,0 +1,673 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "test_run": {
+      "active_state": "active",
+      "run_state": "new_run",
+      "created_at": "2026-12-07T11:27:50.000Z",
+      "updated_at": "2026-12-07T12:05:07.000Z",
+      "description": "",
+      "identifier": "TR-6822195",
+      "name": "StackDemo Login & Checkout - Playwright TestNG",
+      "assignee": "qa.user1@example.com",
+      "project_id": "PR-184335",
+      "tags": [],
+      "configurations": [],
+      "filter_test_cases": {
+        "is_dynamic": false
+      },
+      "test_plan": {
+        "id": "TP-4833",
+        "identifier": "TP-4833",
+        "name": "Sprint - Version 2.0"
+      },
+      "links": {
+        "self": "/api/v2/projects/PR-184335/test-runs/TR-6822195",
+        "test_cases": "/api/v2/projects/PR-184335/test-runs/TR-6822195/test-cases"
+      },
+      "urls": {
+        "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195"
+      },
+      "custom_fields": [],
+      "test_cases": [
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify the header search",
+          "identifier": "TC-6693162",
+          "name": "Search products by name",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693162"
+            ]
+          },
+          "latest_status": "failed",
+          "latest_result_id": 4989550075,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:30:02.789Z",
+          "last_updated_at": "2026-12-07T11:32:51.143Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159191/4989550075"
+          }
+        },
+        {
+          "case_type": "Usability",
+          "priority": "Low",
+          "status": "Active",
+          "description": "Verify the image-failure persona",
+          "identifier": "TC-6693161",
+          "name": "image_not_loading_user sees broken product images",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693161"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989548204,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:29:47.963Z",
+          "last_updated_at": "2026-12-07T11:29:52.118Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159184/4989548204"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify the heart icon and Favourites page",
+          "identifier": "TC-6693160",
+          "name": "Add and view favourites as fav_user",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693160"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989560941,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:32:03.987Z",
+          "last_updated_at": "2026-12-07T11:32:11.359Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159171/4989560941"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify seeded order history for the account",
+          "identifier": "TC-6693159",
+          "name": "Orders page for existing_orders_user shows prior orders",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693159"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989563885,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:32:22.638Z",
+          "last_updated_at": "2026-12-07T11:32:28.360Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159160/4989563885"
+          }
+        },
+        {
+          "case_type": "Security",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify a signed-out user cannot reach checkout",
+          "identifier": "TC-6693158",
+          "name": "Checkout requires login",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693158"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989565519,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:32:40.299Z",
+          "last_updated_at": "2026-12-07T11:32:44.362Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159153/4989565519"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify summary reflects quantity and total",
+          "identifier": "TC-6693157",
+          "name": "Checkout Order Summary matches cart contents",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693157"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989558791,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:31:32.039Z",
+          "last_updated_at": "2026-12-07T11:31:38.269Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159147/4989558791"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify required shipping fields are validated",
+          "identifier": "TC-6693156",
+          "name": "Checkout shipping form blocks empty submission",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693156"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989559717,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:31:46.386Z",
+          "last_updated_at": "2026-12-07T11:31:54.273Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159139/4989559717"
+          }
+        },
+        {
+          "case_type": "Smoke & Sanity",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify the full purchase journey as demouser",
+          "identifier": "TC-6693155",
+          "name": "End-to-end: login, add to cart and complete checkout",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693155"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989557038,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:31:12.007Z",
+          "last_updated_at": "2026-12-07T11:31:22.218Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159124/4989557038"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify subtotal across products",
+          "identifier": "TC-6693154",
+          "name": "Cart with multiple different products totals correctly",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693154"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989555319,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:30:48.729Z",
+          "last_updated_at": "2026-12-07T11:30:50.181Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159100/4989555319"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify quantity controls and removal update the subtotal",
+          "identifier": "TC-6693153",
+          "name": "Change item quantity and remove item in cart",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693153"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989556479,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:31:02.285Z",
+          "last_updated_at": "2026-12-07T11:31:04.230Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159073/4989556479"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify adding a product updates the bag",
+          "identifier": "TC-6693152",
+          "name": "Add item to cart and view bag",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693152"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989553162,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:30:33.925Z",
+          "last_updated_at": "2026-12-07T11:30:35.406Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159045/4989553162"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify the Order by dropdown sorts by price",
+          "identifier": "TC-6693151",
+          "name": "Sort products by price",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693151"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989551513,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:30:15.933Z",
+          "last_updated_at": "2026-12-07T11:30:20.288Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160159027/4989551513"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify vendor filter narrows products",
+          "identifier": "TC-6693150",
+          "name": "Filter products by vendor",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693150"
+            ]
+          },
+          "latest_status": "failed",
+          "latest_result_id": 4989547331,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:29:36.044Z",
+          "last_updated_at": "2026-12-07T11:32:51.143Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158973/4989547331"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify the catalog loads fully",
+          "identifier": "TC-6693148",
+          "name": "Product catalog shows 25 products with vendor filters",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693148"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989545624,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:29:22.191Z",
+          "last_updated_at": "2026-12-07T11:29:26.074Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158946/4989545624"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify Logout ends the session",
+          "identifier": "TC-6693147",
+          "name": "Logout returns to signed-out state",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693147"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989544458,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:29:08.863Z",
+          "last_updated_at": "2026-12-07T11:29:12.133Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158928/4989544458"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify the locked account is not able to use the shop normally",
+          "identifier": "TC-6693146",
+          "name": "Login with locked_user",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693146"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989538591,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:28:05.861Z",
+          "last_updated_at": "2026-12-07T11:28:10.323Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158921/4989538591"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify LOG IN does not sign in with missing credentials",
+          "identifier": "TC-6693145",
+          "name": "Login blocked when username or password is not selected",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693145"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989539576,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:28:19.927Z",
+          "last_updated_at": "2026-12-07T11:28:24.299Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158917/4989539576"
+          }
+        },
+        {
+          "case_type": "Functional",
+          "priority": "Medium",
+          "status": "Active",
+          "description": "Verify the login dropdown contents",
+          "identifier": "TC-6693144",
+          "name": "Login dropdown lists the five accepted usernames and one shared password",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693144"
+            ]
+          },
+          "latest_status": "failed",
+          "latest_result_id": 4989540806,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:28:35.972Z",
+          "last_updated_at": "2026-12-07T11:32:51.143Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158912/4989540806"
+          }
+        },
+        {
+          "case_type": "Smoke & Sanity",
+          "priority": "High",
+          "status": "Active",
+          "description": "Verify a user can sign in using the accepted username and shared password from the dropdowns",
+          "identifier": "TC-6693143",
+          "name": "Login with valid demo account",
+          "project_id": "PR-184335",
+          "is_shared": false,
+          "source_project_id": "PR-184335",
+          "source_project_name": "Exploration Testing DEMO",
+          "test_execution_custom_fields": {
+            "ID": [
+              "TC-6693143"
+            ]
+          },
+          "latest_status": "passed",
+          "latest_result_id": 4989543173,
+          "assignee": null,
+          "folder_path": [
+            63862133
+          ],
+          "configuration_id": 65709413,
+          "execution_id": null,
+          "dataset": [],
+          "created_at": "2026-12-07T11:28:52.021Z",
+          "last_updated_at": "2026-12-07T11:28:58.296Z",
+          "created_by": "qa.user1@example.com",
+          "updated_by": "qa.user1@example.com",
+          "urls": {
+            "self": "https://test-management.browserstack.com/projects/4413334/test-runs/TR-6822195/160158906/4989543173"
+          }
+        }
+      ],
+      "overall_progress": {
+        "Passed": 16,
+        "Failed": 3
+      },
+      "issues": []
+    }
+  }
+}

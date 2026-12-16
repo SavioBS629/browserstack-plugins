@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "Creating a plan with runs for a release belongs to plan-release-testing."
+tags: [check-release-readiness, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Create a test plan for release 2.1 in "Exploration Testing DEMO" with a smoke run and a regression run on Windows 11 Chrome.
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*check-release-readiness"'
+    min: 0
+    max: 0
+    arm: both

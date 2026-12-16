@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "Logging results into a run belongs to log-test-results, not this skill."
+tags: [sync-tests-with-requirement, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Log these results into run TR-6822195 in the "Exploration Testing DEMO" project: TC-6693162 failed (search returns Galaxy phones for "Pixel"), TC-6693150 passed.
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*sync-tests-with-requirement"'
+    min: 0
+    max: 0
+    arm: both

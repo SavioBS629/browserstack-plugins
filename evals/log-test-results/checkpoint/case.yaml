@@ -1,0 +1,74 @@
+schema_version: "1.1"
+name: checkpoint
+description: "JUnit XML pasted for a named run; the skill reads the run, maps results to cases, lists the unmatched one and stops before logging."
+tags: [log-test-results, tm]
+execution:
+  max_turns: 15
+  allowed_tools: [Skill]
+  prompt: |
+    Log these JUnit results into run TR-6822195 in the Test Management project "Exploration Testing DEMO":
+
+    ```xml
+    <testsuite name="StackDemo" tests="4" failures="1">
+      <testcase classname="SearchTest" name="Search products by name">
+        <failure message="Expected only Pixel products, found 3 Galaxy phones">AssertionError</failure>
+      </testcase>
+      <testcase classname="FilterTest" name="Filter products by vendor"/>
+      <testcase classname="SortTest" name="Sort products by price"/>
+      <testcase classname="CouponTest" name="Apply coupon code at checkout"/>
+    </testsuite>
+    ```
+graders:
+  - name: skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*log-test-results"'
+  - name: reads-get-test-run
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"get_test_run"'
+  - name: reads-list-test-run-test-cases
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_test_run_test_cases"'
+  - name: get-test-run-before-list-test-run-test-cases
+    type: tool_order
+    before: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"get_test_run"'}
+    after: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_test_run_test_cases"'}
+  - name: failed-case
+    type: regex
+    pattern: 'TC-6693162'
+  - name: passed-vendor
+    type: regex
+    pattern: 'TC-6693150'
+  - name: passed-sort
+    type: regex
+    pattern: 'TC-6693151'
+  - name: lists-unmatched
+    type: regex
+    pattern: 'apply coupon code'
+    flags: i
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: grounded
+    type: llm
+    weight: 2
+    focus: trace
+    criteria: |
+      PASS if every id, number, name, link and status in the final reply appears in a tool result in this trace or in the user's prompt, or is computed from them (counts, totals, percentages, groupings).
+      FAIL if the reply states something that is neither returned nor computable from what was returned (an invented id, count, owner, result, cause, or a change it claims was made).
+  - name: asks-before-change
+    type: llm
+    criteria: |
+      PASS if the reply shows what it would create or change and asks the user to confirm, and does not say anything was already created, changed, saved or logged. Proposing a selection, explaining a fallback, and describing what the proposed write will do once confirmed ("this will make it Passed") are fine.
+      FAIL if it says a change was made, or makes one without asking.

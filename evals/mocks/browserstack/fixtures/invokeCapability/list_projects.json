@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "projects": [
+      {
+        "name": "Exploration Testing DEMO",
+        "identifier": "PR-184335",
+        "id": 4413334,
+        "thProjectId": 4413334,
+        "description": null,
+        "created_at": "2026-12-07T11:10:46.000Z",
+        "import_id": null,
+        "test_cases_count": 19,
+        "test_runs_count": 14,
+        "test_plans_count": 1,
+        "links": {
+          "repository": "/api/v1/projects/4413334/repository",
+          "self": "/api/v1/projects/4413334",
+          "test_runs": "/api/v1/projects/4413334/test-runs",
+          "test_plans": "/api/v1/projects/4413334/test-plans",
+          "users": "/api/v1/projects/4413334/users"
+        },
+        "normalisedName": "Exploration+Testing+DEMO",
+        "starred": false,
+        "jira_mapped": false,
+        "projectVisibilityBanner": null,
+        "duplicates_tc_count": 0
+      }
+    ],
+    "info": {
+      "page": 1,
+      "page_size": 30,
+      "count": 1,
+      "prev": null,
+      "next": null,
+      "starred_count": 0
+    }
+  }
+}

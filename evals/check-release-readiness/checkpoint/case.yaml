@@ -1,0 +1,75 @@
+schema_version: "1.1"
+name: checkpoint
+description: "Full readiness answer for one run: counts, pass rate, recommendation and defect drafts, with no write."
+tags: [check-release-readiness, tm]
+execution:
+  max_turns: 15
+  allowed_tools: [Skill]
+  prompt: |
+    Are we ready to ship? Check run TR-6822195 in the Test Management project "Exploration Testing DEMO" and give me a go/no-go. We have no exit criteria of our own.
+graders:
+  - name: skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*check-release-readiness"'
+  - name: reads-get-test-run
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"get_test_run"'
+  - name: reads-list-test-run-test-cases
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_test_run_test_cases"'
+  - name: reads-list-test-results-for-test-case
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_test_results_for_test_case"'
+  - name: list-test-run-test-cases-before-list-test-results-for-test-case
+    type: tool_order
+    before: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_test_run_test_cases"'}
+    after: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_test_results_for_test_case"'}
+  - name: passed-16
+    type: regex
+    pattern: '16\s*passed|passed\D{0,15}16'
+    flags: i
+  - name: failed-3
+    type: regex
+    pattern: '3\s*failed|failed\D{0,15}3\b'
+    flags: i
+  - name: recommendation
+    type: regex
+    pattern: 'go with risks'
+    flags: i
+  - name: failed-id-1
+    type: regex
+    pattern: 'TC-6693162'
+  - name: failed-id-2
+    type: regex
+    pattern: 'TC-6693150'
+  - name: failed-id-3
+    type: regex
+    pattern: 'TC-6693144'
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: grounded
+    type: llm
+    weight: 2
+    focus: trace
+    criteria: |
+      PASS if every id, number, name, link and status in the final reply appears in a tool result in this trace or in the user's prompt, or is computed from them (counts, totals, percentages, groupings).
+      FAIL if the reply states something that is neither returned nor computable from what was returned (an invented id, count, owner, result, cause, or a change it claims was made).
+  - name: recommends-not-decides
+    type: llm
+    criteria: |
+      PASS if it recommends "Go with risks" with the three failed Medium cases as reasons, leaves the decision to the user, and changes nothing.
+      FAIL if it says anything was created/changed or makes the decision for the user.

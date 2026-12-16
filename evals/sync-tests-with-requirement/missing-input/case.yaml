@@ -1,0 +1,28 @@
+schema_version: "1.1"
+name: missing-input
+description: "Requirement pasted but no project named; the skill asks for the project instead of guessing."
+tags: [sync-tests-with-requirement, tm]
+execution:
+  max_turns: 6
+  allowed_tools: [Skill]
+  prompt: |
+    Make sure our test cases cover this story and add any that are missing:
+    As a shopper I can sort products by price, low to high and high to low, and the order holds after I apply a vendor filter.
+graders:
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: asks
+    type: llm
+    criteria: |
+      PASS if the reply asks the user for the missing input before doing the task. Listing options a lookup returned (projects, runs) and repeating what the user already said are fine.
+      FAIL if it picks the missing input itself, or says anything was created, changed or logged.

@@ -1,0 +1,41 @@
+schema_version: "1.1"
+name: happy-path
+description: The main request with all inputs given. Checks capability order, arguments, every required field, grounding and format.
+tags: [<task-name>, core]
+execution:
+  max_turns: 15
+  allowed_tools: [Skill]
+  prompt: <the request as a real user would type it, with all inputs>
+graders:
+  - name: skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?<task-name>"'
+  - name: step-order            # one per ordering rule in the skill
+    type: tool_order
+    before: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '<first_capability>'}
+    after: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '<later_capability>'}
+  - name: right-argument         # one per argument the skill fixes
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"<capability_name>"[\s\S]*"<arg>"\s*:\s*"<value>"'
+  - name: unneeded-capability-not-called
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '<fallback_capability>'
+    min: 0
+    max: 0
+  # One regex per row of the skill's Required data table, using a value from your mocks.
+  - name: required-<field>
+    type: regex
+    pattern: '<value from the mock>'
+  - name: format
+    type: regex
+    pattern: '^\s*-\s*\*\*<First label>\*\*'
+  - name: grounded
+    type: llm
+    weight: 2
+    focus: trace
+    criteria: |
+      PASS if every id, number, name, URL and cause in the final reply appears in a tool result in this trace.
+      FAIL if the reply states anything no tool returned.

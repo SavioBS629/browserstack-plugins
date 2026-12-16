@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "priority": {
+      "values": [
+        {
+          "internal_name": "critical",
+          "is_default": 0,
+          "value": 9263,
+          "name": "Critical"
+        },
+        {
+          "internal_name": "high",
+          "is_default": 0,
+          "value": 9262,
+          "name": "High"
+        },
+        {
+          "internal_name": "low",
+          "is_default": 0,
+          "value": 9260,
+          "name": "Low"
+        },
+        {
+          "internal_name": "medium",
+          "is_default": 0,
+          "value": 9261,
+          "name": "Medium"
+        }
+      ]
+    },
+    "info": {
+      "page": 1,
+      "page_size": 30,
+      "count": 4,
+      "prev": null,
+      "next": null
+    },
+    "success": true
+  }
+}

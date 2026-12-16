@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "info": {
+      "page": 1,
+      "page_size": 30,
+      "count": 1,
+      "prev": null,
+      "next": null
+    },
+    "configurations": [
+      {
+        "id": 65709413,
+        "name": "Windows 11 - Chrome 158.0",
+        "os": "Windows",
+        "os_version": "11",
+        "device": null,
+        "browser": "Chrome",
+        "browser_version": "158.0",
+        "record_status": "active",
+        "is_valid_on_bstack": false,
+        "is_suggested": false,
+        "group_id": 1,
+        "created_at": "2026-11-19T13:45:19.000Z",
+        "scope": "global",
+        "project": null
+      }
+    ]
+  }
+}

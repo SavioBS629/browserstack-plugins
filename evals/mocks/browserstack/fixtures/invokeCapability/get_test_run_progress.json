@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "success": true,
+    "configurations": [],
+    "info": {
+      "page": 1,
+      "page_size": 30,
+      "count": 0,
+      "prev": null,
+      "next": null
+    }
+  }
+}

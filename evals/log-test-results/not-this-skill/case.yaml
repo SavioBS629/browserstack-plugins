@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "Finding duplicates and archiving stale cases belongs to clean-up-test-repository."
+tags: [log-test-results, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Find duplicate test cases in the "StackDemo Login & Checkout" folder of "Exploration Testing DEMO" and archive the stale ones.
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*log-test-results"'
+    min: 0
+    max: 0
+    arm: both

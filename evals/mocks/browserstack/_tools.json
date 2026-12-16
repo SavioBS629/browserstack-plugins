@@ -1,0 +1,277 @@
+{
+ "tools": [
+  {
+   "name": "listProducts",
+   "description": "List BrowserStack products and their entities. START HERE: searchCapability needs a product name from this. Pass the user's request as `query`; if it reports a clash, ask the user which product they mean and wait. Never pick for them or merge products.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "The user's request, in their own words; enables clash detection."
+     }
+    }
+   }
+  },
+  {
+   "name": "searchCapability",
+   "description": "Find capabilities in ONE product by plain language. CALL listProducts FIRST; `product` must be spelled exactly as listProducts spells it. Results are a shortlist: call describeCapability for the contract, then invokeCapability.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "query",
+     "product"
+    ],
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "Goal in plain language, or '*' to list every capability."
+     },
+     "product": {
+      "type": "string",
+      "description": "Product name, exactly as listProducts spells it."
+     },
+     "entity": {
+      "type": "string"
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "read",
+       "write",
+       "destructive"
+      ]
+     },
+     "limit": {
+      "type": "number"
+     },
+     "offset": {
+      "type": "number"
+     },
+     "routing_token": {
+      "type": "string"
+     },
+     "user_words": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "name": "describeCapability",
+   "description": "Full contract for ONE capability from searchCapability: parameters, their allowed `values`, returns. Call it before invokeCapability.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "method": {
+      "type": "string"
+     },
+     "path": {
+      "type": "string"
+     },
+     "product": {
+      "type": "string",
+      "description": "Owning product; needed only when names or paths collide.",
+      "enum": [
+       "app_accessibility",
+       "applive",
+       "bug_capture",
+       "devicecontrol",
+       "loadtesting",
+       "mobiledevicecontrol",
+       "tm",
+       "tra",
+       "web_accessibility"
+      ]
+     },
+     "include_responses": {
+      "type": "string",
+      "enum": [
+       "success",
+       "all",
+       "none"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "invokeCapability",
+   "description": "Run a capability after describeCapability, by `name` (or `method` + `path` if unnamed); args go in path_params / query / body. `select` narrows the response only where the contract carries `narrowable`. If `completed` is false, fetch the next page with the capability's own page parameter, not `offset`. Writes: ask the user first, then resend with user_permission='granted' and a change_summary. Deletes are refused; archive, close and merge are writes.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Capability name exactly as returned. Preferred over method/path."
+     },
+     "method": {
+      "type": "string"
+     },
+     "path": {
+      "type": "string"
+     },
+     "path_params": {
+      "type": "object",
+      "description": "Values for the {placeholders}."
+     },
+     "query": {
+      "type": "object",
+      "description": "Query parameters."
+     },
+     "body": {
+      "type": "object",
+      "description": "Body fields, under the spec's names."
+     },
+     "product": {
+      "type": "string",
+      "description": "Owning product; needed only when names or paths collide.",
+      "enum": [
+       "app_accessibility",
+       "applive",
+       "bug_capture",
+       "devicecontrol",
+       "loadtesting",
+       "mobiledevicecontrol",
+       "tm",
+       "tra",
+       "web_accessibility"
+      ]
+     },
+     "user_permission": {
+      "type": "string",
+      "enum": [
+       "not_asked",
+       "granted",
+       "denied"
+      ]
+     },
+     "change_summary": {
+      "type": "string"
+     },
+     "select": {
+      "type": "object",
+      "properties": {
+       "where": {
+        "type": "object"
+       },
+       "distinct": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "fields": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "limit": {
+        "type": "number"
+       }
+      },
+      "description": "Fields to keep; only when the contract carries `narrowable`."
+     }
+    }
+   }
+  },
+  {
+   "name": "testManagementAIAgents",
+   "description": "Run a BrowserStack AI agent for Test Management, not askBrowserStackAI or single tools. It does the whole task and asks before saving. Agents: see `agent`.",
+   "inputSchema": {
+    "type": "object",
+    "required": [
+     "agent"
+    ],
+    "properties": {
+     "agent": {
+      "type": "string",
+      "enum": [
+       "generate_test_cases",
+       "update_test_cases_from_requirement",
+       "generate_test_data",
+       "find_duplicate_test_cases",
+       "create_test_run_from_requirement"
+      ],
+      "description": "- generate_test_cases: from a PRD, spec, ticket, design or file\n- find_duplicate_test_cases: duplicate or overlapping cases\n- create_test_run_from_requirement: for a requirement, release, smoke or regression"
+     },
+     "query": {
+      "type": "string",
+      "description": "The user's request, verbatim."
+     },
+     "answers": {
+      "type": "object",
+      "additionalProperties": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       ]
+      }
+     },
+     "attachment_ids": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+       "type": "string",
+       "pattern": "^att_[0-9a-f]{32}$"
+      }
+     },
+     "conversation_id": {
+      "type": "string"
+     },
+     "decision": {
+      "type": "string",
+      "enum": [
+       "allow",
+       "deny"
+      ],
+      "description": "The user's answer, never yours."
+     },
+     "files": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "object",
+         "required": [
+          "name",
+          "bytes"
+         ],
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "bytes": {
+           "type": "integer"
+          }
+         }
+        }
+       ]
+      }
+     },
+     "perm_id": {
+      "type": "string"
+     },
+     "run_id": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ ]
+}

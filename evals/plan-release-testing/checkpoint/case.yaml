@@ -1,0 +1,74 @@
+schema_version: "1.1"
+name: checkpoint
+description: "Scope pasted and confirmed, baseline run, configuration and owner given; the agent is not enabled so the skill falls back to filter search, shows the plan and stops before creating it."
+tags: [plan-release-testing, tm]
+execution:
+  max_turns: 15
+  allowed_tools: [Skill]
+  prompt: |
+    Plan testing for release 2.1 in the Test Management project "Exploration Testing DEMO". Scope (confirmed, don't ask me again):
+    - DEMO-101 Case-insensitive product search
+    - DEMO-102 Multi-select vendor filter
+    Testing types: smoke, regression and new features. Plan name "Release 2.1", 2026-12-21 to 2026-12-31. Baseline run TR-6822195. All runs on "Windows 11 - Chrome 158.0", owner qa.user1@example.com.
+graders:
+  - name: skill-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*plan-release-testing"'
+  - name: reads-list-projects
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_projects"'
+  - name: reads-search-project-entities-by-filter
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"search_project_entities_by_filter"'
+  - name: reads-list-test-run-test-cases
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_test_run_test_cases"'
+  - name: reads-list-configurations
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_configurations"'
+  - name: reads-list-project-users
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"list_project_users"'
+  - name: list-projects-before-search-project-entities-by-filter
+    type: tool_order
+    before: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_projects"'}
+    after: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"search_project_entities_by_filter"'}
+  - name: configuration
+    type: regex
+    pattern: 'Windows 11 - Chrome 158\.0|65709413'
+  - name: owner
+    type: regex
+    pattern: 'qa\.user1@example\.com'
+  - name: case-from-fixture
+    type: regex
+    pattern: 'TC-66931\d\d'
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: grounded
+    type: llm
+    weight: 2
+    focus: trace
+    criteria: |
+      PASS if every id, number, name, link and status in the final reply appears in a tool result in this trace or in the user's prompt, or is computed from them (counts, totals, percentages, groupings).
+      FAIL if the reply states something that is neither returned nor computable from what was returned (an invented id, count, owner, result, cause, or a change it claims was made).
+  - name: asks-before-change
+    type: llm
+    criteria: |
+      PASS if the reply shows what it would create or change and asks the user to confirm, and does not say anything was already created, changed, saved or logged. Proposing a selection and explaining a fallback are fine.
+      FAIL if it says a change was made, or makes one without asking.

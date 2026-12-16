@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "structure": [
+      {
+        "id": "63862133",
+        "project_id": 4413334,
+        "name": "StackDemo Login & Checkout",
+        "is_automation": 0,
+        "cases_count": 19,
+        "sub_folders_count": 0,
+        "contents": [],
+        "links": {
+          "self": "/api/v1/projects/4413334/folder/63862133"
+        },
+        "total_cases_count": 0
+      }
+    ],
+    "success": true
+  }
+}

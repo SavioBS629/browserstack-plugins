@@ -1,0 +1,1741 @@
+{
+ "ok": true,
+ "completed": true,
+ "http_response": {
+  "status": 200
+ },
+ "body": {
+  "success": true,
+  "test_cases": [
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:14:02.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:30:05.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the header search",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159191,
+    "identifier": "TC-6693162",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159191",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159191/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Search products by name",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:14:02.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:29.000Z",
+    "case_type": {
+     "id": 9385,
+     "internal_name": "usability",
+     "field_name": "category",
+     "name": "Usability"
+    },
+    "priority": {
+     "id": 9260,
+     "internal_name": "low",
+     "field_name": "priority",
+     "name": "Low"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the image-failure persona",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159184,
+    "identifier": "TC-6693161",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159184",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159184/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "image_not_loading_user sees broken product images",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed out",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:14:00.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:28:02.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the heart icon and Favourites page",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159171,
+    "identifier": "TC-6693160",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159171",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159171/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Add and view favourites as fav_user",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as fav_user",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 3,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:59.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:41.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify seeded order history for the account",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159160,
+    "identifier": "TC-6693159",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159160",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159160/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Orders page for existing_orders_user shows prior orders",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed out",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:59.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:40.000Z",
+    "case_type": {
+     "id": 9383,
+     "internal_name": "security",
+     "field_name": "category",
+     "name": "Security"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify a signed-out user cannot reach checkout",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159153,
+    "identifier": "TC-6693158",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159153",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159153/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Checkout requires login",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed out",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:58.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:33.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify summary reflects quantity and total",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159147,
+    "identifier": "TC-6693157",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159147",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159147/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Checkout Order Summary matches cart contents",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser; iPhone 12 added with quantity 2",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:57.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:34.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify required shipping fields are validated",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159139,
+    "identifier": "TC-6693156",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159139",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159139/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Checkout shipping form blocks empty submission",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser; iPhone 12 in the bag; on the Shipping Address page",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:56.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:33.000Z",
+    "case_type": {
+     "id": 9384,
+     "internal_name": "smoke_sanity",
+     "field_name": "category",
+     "name": "Smoke & Sanity"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the full purchase journey as demouser",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159124,
+    "identifier": "TC-6693155",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159124",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159124/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "End-to-end: login, add to cart and complete checkout",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com signed out. Use demouser and the shared password from the login dropdown",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 5,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:55.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:31.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify subtotal across products",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159100,
+    "identifier": "TC-6693154",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159100",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159100/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Cart with multiple different products totals correctly",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser with an empty cart",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:54.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:30.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify quantity controls and removal update the subtotal",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159073,
+    "identifier": "TC-6693153",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159073",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159073/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Change item quantity and remove item in cart",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser; iPhone 12 in the bag",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 3,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:54.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:30.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify adding a product updates the bag",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159045,
+    "identifier": "TC-6693152",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159045",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159045/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Add item to cart and view bag",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser with an empty cart",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:53.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:28.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the Order by dropdown sorts by price",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160159027,
+    "identifier": "TC-6693151",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160159027",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160159027/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Sort products by price",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:51.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:27.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify vendor filter narrows products",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158973,
+    "identifier": "TC-6693150",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158973",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158973/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Filter products by vendor",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:50.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T12:02:26.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the catalog loads fully",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158946,
+    "identifier": "TC-6693148",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158946",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158946/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Product catalog shows 25 products with vendor filters",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:49.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:51:43.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify Logout ends the session",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158928,
+    "identifier": "TC-6693147",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158928",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158928/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Logout returns to signed-out state",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Signed in as demouser",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 1,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:49.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:51:43.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the locked account is not able to use the shop normally",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158921,
+    "identifier": "TC-6693146",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158921",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158921/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Login with locked_user",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com signed out and click 'Sign In'",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 1,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:48.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:51:42.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify LOG IN does not sign in with missing credentials",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158917,
+    "identifier": "TC-6693145",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158917",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158917/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Login blocked when username or password is not selected",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com signed out and click 'Sign In'",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:47.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:51:41.000Z",
+    "case_type": {
+     "id": 9379,
+     "internal_name": "functional",
+     "field_name": "category",
+     "name": "Functional"
+    },
+    "priority": {
+     "id": 9261,
+     "internal_name": "medium",
+     "field_name": "priority",
+     "name": "Medium"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify the login dropdown contents",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158912,
+    "identifier": "TC-6693144",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158912",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158912/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Login dropdown lists the five accepted usernames and one shared password",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com signed out and click 'Sign In'",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 2,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   },
+   {
+    "assignee": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "creator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "created_at": "2026-12-07T11:13:46.000Z",
+    "updator_details": {
+     "id": 146759,
+     "full_name": "QA User 1",
+     "email": "qa.user1@example.com"
+    },
+    "updated_at": "2026-12-07T11:51:37.000Z",
+    "case_type": {
+     "id": 9384,
+     "internal_name": "smoke_sanity",
+     "field_name": "category",
+     "name": "Smoke & Sanity"
+    },
+    "priority": {
+     "id": 9262,
+     "internal_name": "high",
+     "field_name": "priority",
+     "name": "High"
+    },
+    "status": {
+     "id": 9319,
+     "internal_name": "active",
+     "field_name": "status",
+     "name": "Active"
+    },
+    "automation_state": {
+     "id": 18172472,
+     "internal_name": "automated",
+     "field_name": "automation_state",
+     "name": "Automated"
+    },
+    "is_shared": false,
+    "description": "Verify a user can sign in using the accepted username and shared password from the dropdowns",
+    "custom_fields": [],
+    "estimate": null,
+    "estimated_duration_seconds": null,
+    "expected_result": null,
+    "id": 160158906,
+    "identifier": "TC-6693143",
+    "is_automation": false,
+    "links": {
+     "self": "/api/v1/projects/4413334/folder/63862133/test-cases/160158906",
+     "detail": "/api/v1/projects/4413334/folder/63862133/test-cases/160158906/detail",
+     "folder": "/api/v1/projects/4413334/folder/63862133/test-cases"
+    },
+    "name": "Login with valid demo account",
+    "history_count": null,
+    "owner": 146759,
+    "preconditions": "Open https://bstackdemo.com signed out",
+    "attachments": [],
+    "project_id": 4413334,
+    "steps": [],
+    "tags": [],
+    "template": "test_case_steps",
+    "template_step_type": "test_case_steps",
+    "template_id": 2,
+    "template_name": "Test Case Steps",
+    "test_case_folder_id": 63862133,
+    "step_count": 4,
+    "test_case_steps": [],
+    "automation_status": {
+     "name": "Automated",
+     "value": "automated"
+    },
+    "test_run_results_count": null,
+    "test_run_results_issues_count": null,
+    "issues": [],
+    "metadata": {
+     "lcnc_build_map": {
+      "resource_path": null,
+      "status": null,
+      "profileId": null
+     },
+     "ai_prompt": {
+      "status": false
+     }
+    },
+    "test_case_dataset": {}
+   }
+  ],
+  "folders": {
+   "63862133": [
+    {
+     "id": 63862133,
+     "name": "StackDemo Login & Checkout",
+     "parent_id": null,
+     "deleted": false,
+     "ui_position": 0
+    }
+   ]
+  },
+  "info": {
+   "page": 1,
+   "page_size": 30,
+   "count": 19,
+   "prev": null,
+   "next": null
+  },
+  "filter_details": {}
+ }
+}

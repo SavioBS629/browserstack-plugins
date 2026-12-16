@@ -1,0 +1,21 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "Asking which tests a diff affects belongs to analyse-change-impact."
+tags: [plan-release-testing, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Which test cases in "Exploration Testing DEMO" does this change affect?
+    ```diff
+    -  if (!user) return redirect('/signin');
+    +  if (!user || user.locked) return redirect('/signin?locked=1');
+    ```
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*plan-release-testing"'
+    min: 0
+    max: 0
+    arm: both

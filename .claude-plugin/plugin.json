@@ -1,0 +1,23 @@
+{
+  "name": "browserstack",
+  "displayName": "BrowserStack",
+  "version": "0.1.0",
+  "description": "Test on real browsers and devices with BrowserStack: workflow skills for Test Management and more, on the hosted BrowserStack MCP server.",
+  "author": {
+    "name": "BrowserStack",
+    "url": "https://www.browserstack.com",
+    "email": "support@browserstack.com"
+  },
+  "homepage": "https://www.browserstack.com/docs/browserstack-mcp-server",
+  "repository": "https://github.com/browserstack/browserstack-plugins",
+  "license": "AGPL-3.0-only",
+  "privacyPolicyUrl": "https://www.browserstack.com/privacy",
+  "keywords": [
+    "browserstack",
+    "testing",
+    "test management",
+    "test reporting",
+    "test plans",
+    "mcp"
+  ]
+}

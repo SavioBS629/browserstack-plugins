@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: not-this-skill
+description: "A go/no-go question on a test run belongs to check-release-readiness."
+tags: [analyse-change-impact, tm]
+execution:
+  max_turns: 12
+  allowed_tools: [Skill]
+  prompt: |
+    Is run TR-6822195 in "Exploration Testing DEMO" good enough to ship? Give me pass rate and a go/no-go.
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)*analyse-change-impact"'
+    min: 0
+    max: 0
+    arm: both

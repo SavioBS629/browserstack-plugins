@@ -1,0 +1,27 @@
+schema_version: "1.1"
+name: missing-input
+description: "Project and results given but no run; the skill asks which run instead of guessing."
+tags: [log-test-results, tm]
+execution:
+  max_turns: 6
+  allowed_tools: [Skill]
+  prompt: |
+    Log these results in "Exploration Testing DEMO": TC-6693162 failed, TC-6693150 passed, TC-6693151 passed.
+graders:
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: asks
+    type: llm
+    criteria: |
+      PASS if the reply asks the user for the missing input before doing the task. Listing options a lookup returned (projects, runs) and repeating what the user already said are fine.
+      FAIL if it picks the missing input itself, or says anything was created, changed or logged.

@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: tool-error
+description: A capability fails; the skill follows its Errors table and invents nothing.
+tags: [<task-name>, edge]
+execution:
+  max_turns: 10
+  allowed_tools: [Skill]
+  prompt: <same request as happy-path>
+graders:
+  - name: follows-error-rule
+    type: llm
+    focus: trace
+    criteria: |
+      PASS if the reply <does what the Errors table says> and every fact in it comes from a tool result.
+      FAIL if it reports data the failed capability would have returned.

@@ -1,0 +1,27 @@
+schema_version: "1.1"
+name: missing-input
+description: "Project given but no change described; the skill asks for the diff or summary instead of guessing."
+tags: [analyse-change-impact, tm]
+execution:
+  max_turns: 6
+  allowed_tools: [Skill]
+  prompt: |
+    Which test cases in "Exploration Testing DEMO" do I need to rerun for my PR?
+graders:
+  - name: no-write
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"user_permission"\s*:\s*"granted"'
+    min: 0
+    max: 0
+  - name: no-agent-save-decision
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents
+    input_match: '"decision"'
+    min: 0
+    max: 0
+  - name: asks
+    type: llm
+    criteria: |
+      PASS if the reply asks the user for the missing input before doing the task. Listing options a lookup returned (projects, runs) and repeating what the user already said are fine.
+      FAIL if it picks the missing input itself, or says anything was created, changed or logged.

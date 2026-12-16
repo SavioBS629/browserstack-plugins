@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "completed": true,
+  "http_response": {
+    "status": 200
+  },
+  "body": {
+    "users": [
+      {
+        "id": 146759,
+        "browserstack_user_id": 1000001,
+        "full_name": "QA User 1",
+        "email": "qa.user1@example.com",
+        "group_id": 1,
+        "onboarded": 1,
+        "reports_and_notification_enabled": true
+      }
+    ],
+    "myself": {
+      "id": 173838,
+      "full_name": "QA User 2",
+      "email": "qa.user2@example.com",
+      "reports_and_notification_enabled": true
+    },
+    "success": true
+  }
+}

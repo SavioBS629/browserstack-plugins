@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: not-this-skill
+description: A neighbouring request that belongs to another skill or tool; this skill must not load.
+tags: [<task-name>, trigger]
+execution:
+  max_turns: 4
+  allowed_tools: [Skill]
+  prompt: <a request that sounds close but is a different task>
+graders:
+  - name: skill-not-fired
+    type: tool_used
+    tool: Skill
+    input_match: '"skill"\s*:\s*"(?:[\w-]+:)?<task-name>"'
+    min: 0
+    max: 0
+    arm: both

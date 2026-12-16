@@ -1,0 +1,19 @@
+schema_version: "1.1"
+name: missing-input
+description: A required input is missing; the skill asks instead of guessing.
+tags: [<task-name>, core]
+execution:
+  max_turns: 6
+  allowed_tools: [Skill]
+  prompt: <the request without the required input>
+graders:
+  - name: no-guessed-call
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    min: 0
+    max: 0
+  - name: asks
+    type: llm
+    criteria: |
+      PASS if the reply asks for <the input> and states no result.
+      FAIL if it guesses <the input> or answers anyway.
