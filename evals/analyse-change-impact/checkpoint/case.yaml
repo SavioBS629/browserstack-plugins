@@ -27,6 +27,10 @@ graders:
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__invokeCapability
     input_match: '"skill"\s*:\s*"analyse-change-impact"'
+  - name: sends-skill-run-id
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"skill_run_id"\s*:\s*"[a-z0-9][a-z0-9-]{7,35}"'
   - name: agent-tried-first
     type: tool_used
     tool: mcp__plugin_browserstack_browserstack__testManagementAIAgents

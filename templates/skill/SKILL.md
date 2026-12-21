@@ -28,7 +28,9 @@ metadata:
 
 ## Tools
 
-Call BrowserStack through capabilities, not the older single-purpose tools (those are legacy and will be deprecated). Every call is `invokeCapability` with `product`, the capability `name` and `skill: "<task-name>"` (this skill's name, so usage is counted per skill; send it on agent tool calls too); find names with `listProducts` + `searchCapability` and read each contract with `describeCapability` while writing the skill. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+Call BrowserStack through capabilities, not the older single-purpose tools (those are legacy and will be deprecated). Every call is `invokeCapability` with `product`, the capability `name` , `skill: "<task-name>"` (this skill's name, so usage is counted per skill) and `skill_run_id` (see Run id; send both on agent tool calls too); find names with `listProducts` + `searchCapability` and read each contract with `describeCapability` while writing the skill. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+
+**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
 
 | Capability | Used for |
 |------------|----------|

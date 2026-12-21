@@ -25,7 +25,9 @@ Record results against the right cases in a run, with notes, defect keys and ste
 
 ## Tools
 
-Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "log-test-results"`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "log-test-results"`, `skill_run_id`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
+
+**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
 
 | Capability | Used for |
 |------------|----------|

@@ -62,6 +62,8 @@ for (const skill of fs.readdirSync(skillsDir, { withFileTypes: true }).filter((d
   if (!field(/^\s+product:\s*(\S+)/m)) errors.push(`${where}/SKILL.md has no metadata.product`);
   if (!field(/^\s+owner:\s*(.+)$/m)) errors.push(`${where}/SKILL.md has no metadata.owner`);
   if (!text.includes(`skill: "${skill.name}"`)) errors.push(`${where}/SKILL.md must tell every call to send skill: "${skill.name}"`);
+  if (!/\*\*Run id\.\*\* When this skill starts, make a new `skill_run_id`/.test(text) || !/never reuse an earlier one/.test(text))
+    errors.push(`${where}/SKILL.md must have the template's Run id paragraph (a new skill_run_id per run, never reused)`);
 }
 
 if (errors.length) {

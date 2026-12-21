@@ -179,6 +179,10 @@
      "skill": {
       "type": "string",
       "description": "Name of the skill making this call, if any."
+     },
+     "skill_run_id": {
+      "type": "string",
+      "description": "Same id on every call of one skill run."
      }
     }
    }
@@ -277,6 +281,10 @@
      "skill": {
       "type": "string",
       "description": "Name of the skill making this call, if any."
+     },
+     "skill_run_id": {
+      "type": "string",
+      "description": "Same id on every call of one skill run."
      }
     }
    }
