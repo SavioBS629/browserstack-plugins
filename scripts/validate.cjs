@@ -3,8 +3,9 @@
 const fs = require("fs");
 const path = require("path");
 
-const root = path.join(__dirname, "..");
-const read = (file) => JSON.parse(fs.readFileSync(path.join(root, file), "utf8"));
+// Work from the repo root, so every file below is read by its fixed path in the repo.
+process.chdir(path.join(__dirname, ".."));
+const read = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 const errors = [];
 
 const manifests = {
@@ -38,10 +39,10 @@ for (const file of [".mcp.json", "mcp.json"]) {
 
 // Each host's marketplace file is present.
 for (const file of [".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"]) {
-  if (!fs.existsSync(path.join(root, file))) errors.push(`${file} is missing`);
+  if (!fs.existsSync(file)) errors.push(`${file} is missing`);
 }
 
-const skillsDir = path.join(root, "skills");
+const skillsDir = "skills";
 let count = 0;
 for (const skill of fs.readdirSync(skillsDir, { withFileTypes: true }).filter((d) => d.isDirectory())) {
   const where = `skills/${skill.name}`;
@@ -51,7 +52,7 @@ for (const skill of fs.readdirSync(skillsDir, { withFileTypes: true }).filter((d
     continue;
   }
   count++;
-  if (!fs.existsSync(path.join(root, "evals", skill.name))) errors.push(`${where} has no evals/${skill.name}/`);
+  if (!fs.existsSync(path.join("evals", skill.name))) errors.push(`${where} has no evals/${skill.name}/`);
   const text = fs.readFileSync(file, "utf8");
   const front = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   const field = (re) => front && (front[1].match(re) || [])[1];
