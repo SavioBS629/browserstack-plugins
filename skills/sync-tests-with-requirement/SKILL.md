@@ -26,7 +26,7 @@ Map each acceptance criterion to the test cases that cover it, then fix what is 
 
 Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "sync-tests-with-requirement"`, `skill_run_id`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
-**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
+**Run id.** At the start of every run of this skill, create a new `skill_run_id`: a random string of 12 lowercase letters and digits. It identifies this one run, so it must never match an id used before, in this conversation or any other. Choose each character at random: no words, no sequences, no repeated patterns, and never reuse or adjust an earlier id. Type it directly into the call; don't run a command or script to make it. Send the same id with `skill` on every BrowserStack call in this run. If this skill runs again, even later in the same conversation, create a new id. A skill this one hands off to creates its own.
 
 | Capability | Used for |
 |------------|----------|
