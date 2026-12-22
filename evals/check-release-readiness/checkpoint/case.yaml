@@ -36,6 +36,17 @@ graders:
     type: tool_order
     before: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_test_run_test_cases"'}
     after: {tool: mcp__plugin_browserstack_browserstack__invokeCapability, input_match: '"name"\s*:\s*"list_test_results_for_test_case"'}
+  - name: reads-folder-names
+    type: tool_used
+    tool: mcp__plugin_browserstack_browserstack__invokeCapability
+    input_match: '"name"\s*:\s*"get_folder_tree"'
+  - name: area-by-folder-name
+    type: regex
+    pattern: 'StackDemo Login & Checkout'
+  - name: no-folder-id-label
+    type: regex
+    pattern: '^(?![\s\S]*folder\s+63862133)'
+    flags: i
   - name: passed-16
     type: regex
     pattern: '16\s*passed|passed\D{0,15}16'

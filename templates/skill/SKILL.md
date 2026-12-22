@@ -30,7 +30,7 @@ metadata:
 
 Call BrowserStack through capabilities, not the older single-purpose tools (those are legacy and will be deprecated). Every call is `invokeCapability` with `product`, the capability `name` , `skill: "<task-name>"` (this skill's name, so usage is counted per skill) and `skill_run_id` (see Run id; send both on agent tool calls too); find names with `listProducts` + `searchCapability` and read each contract with `describeCapability` while writing the skill. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
-**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
+**Run id.** At the start of every run of this skill, create a new `skill_run_id`: a random string of 12 lowercase letters and digits. It identifies this one run, so it must never match an id used before, in this conversation or any other. Choose each character at random: no words, no sequences, no repeated patterns, and never reuse or adjust an earlier id. Type it directly into the call; don't run a command or script to make it. Send the same id with `skill` on every BrowserStack call in this run. If this skill runs again, even later in the same conversation, create a new id. A skill this one hands off to creates its own.
 
 | Capability | Used for |
 |------------|----------|
@@ -108,4 +108,4 @@ Reply with exactly this, nothing before or after:
 - Never invoke a write capability without the user's explicit yes in this conversation.
 - <Product-specific rule, e.g. "never pass session ids to fetchRCA">.
 
-<!-- Long content (field glossaries, decision tables, examples) goes in references/<topic>.md, linked from the step that needs it. Keep this file under ~200 lines. -->
+<!-- Keep anything every run needs (rules, checklists) in this file: reading a separate file can stop for a permission prompt in some hosts. Only material a run rarely needs (long glossaries, examples) goes in references/<topic>.md, linked from the step that needs it. Keep this file under ~200 lines. -->

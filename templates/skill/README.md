@@ -11,7 +11,7 @@ A skill is a playbook Claude follows for one task, using BrowserStack capabiliti
 ```
 skills/<task-name>/
   SKILL.md                 from SKILL.md in this folder
-  references/<topic>.md    optional, for long tables or examples
+  references/<topic>.md    optional, only for material a run rarely needs
 evals/<task-name>/
   happy-path/              one folder per case, copied from eval-cases/ in this folder
   missing-input/

@@ -26,11 +26,12 @@ Give the user a readiness summary for a plan or set of runs, a go or no-go recom
 
 Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "check-release-readiness"`, `skill_run_id`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
-**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
+**Run id.** At the start of every run of this skill, create a new `skill_run_id`: a random string of 12 lowercase letters and digits. It identifies this one run, so it must never match an id used before, in this conversation or any other. Choose each character at random: no words, no sequences, no repeated patterns, and never reuse or adjust an earlier id. Type it directly into the call; don't run a command or script to make it. Send the same id with `skill` on every BrowserStack call in this run. If this skill runs again, even later in the same conversation, create a new id. A skill this one hands off to creates its own.
 
 | Capability | Used for |
 |------------|----------|
 | `list_projects` | Project name to integer `id` and `PR-NNN` `identifier` |
+| `get_folder_tree` | Folder names for the folder ids the run returns |
 | `get_test_plan` | The plan's name, dates and run count |
 | `list_test_plan_test_runs` | The runs in a plan, with state and progress |
 | `get_test_run` | One run's header and status counts |
@@ -65,7 +66,7 @@ Call `list_projects` with `query: {q: <name>}`; keep `id` and `identifier`.
 
 ### 2. Read status by area
 
-For each run call `list_test_run_test_cases` with `path_params: {project_id: <identifier>, test_run_id: <TR-NNN>}` and `query: {page_size: 300, p: <page>}`. Keep `identifier`, `name`, `priority`, `folder_path`, `latest_status`, `configuration_id`. Group by the first folder in `folder_path` (the area). `folder_path` holds folder ids, not names: label an area with the folder name the user gave, otherwise "folder <id>". Count passed, failed, blocked, retest, untested and skipped per area and in total. Pass rate = passed ÷ (total − untested), shown with the untested count beside it.
+For each run call `list_test_run_test_cases` with `path_params: {project_id: <identifier>, test_run_id: <TR-NNN>}` and `query: {page_size: 300, p: <page>}`. Keep `identifier`, `name`, `priority`, `folder_path`, `latest_status`, `configuration_id`. Group by the first folder in `folder_path` (the area). `folder_path` holds folder ids, not names: call `get_folder_tree` once with `path_params: {project_id: <id>}` and match each id to a folder `id` in `structure` or its nested `contents` to get its `name`. Label each area with that name; only if the id isn't in the tree, write "folder <id>". Count passed, failed, blocked, retest, untested and skipped per area and in total. Pass rate = passed ÷ (total − untested), shown with the untested count beside it.
 
 When the run has several configurations, call `get_test_run_progress` with `path_params: {project_id: <id>, test_run_id: <TR-NNN>}` and `query: {p: 1}`; read `configurations[].name` and the counts under `overall_progress_by_status_id` by `result_status.internal_name`.
 
@@ -98,7 +99,7 @@ Every answer contains these fields, each from a tool or agent result in this run
 |-------|------------|-----------------------|
 | Plan | `get_test_plan` | `test_plan.identifier`, `test_plan.name`, `test_plan.urls.self` |
 | Runs | `list_test_plan_test_runs` / `get_test_run` | `identifier`, `name`, `run_state` |
-| Counts by area | `list_test_run_test_cases` | `latest_status`, `folder_path`, `priority` per row |
+| Counts by area | `list_test_run_test_cases`, `get_folder_tree` | `latest_status`, `folder_path`, `priority` per row; folder `name` |
 | Counts by configuration | `get_test_run_progress` | `configurations[].name`, `overall_progress_by_status_id` |
 | Failure note and defects | `list_test_results_for_test_case` | `test_results[].description`, `test_results[].issues` |
 | Defect draft steps | `get_test_case` | `data.test_case.steps` |

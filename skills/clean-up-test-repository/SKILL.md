@@ -26,7 +26,7 @@ Give the user a healthier repository: duplicates resolved, weak cases rewritten,
 
 Every BrowserStack call is `invokeCapability` with `product: "tm"`, the capability `name`, `skill: "clean-up-test-repository"`, `skill_run_id`, and `path_params` / `query` / `body` as shown. Tool names are bare; the host adds its own prefix. If a tool isn't visible, search for it before saying it's unavailable.
 
-**Run id.** When this skill starts, make a new `skill_run_id`: 8 random lowercase letters and digits, not a pattern such as `abcd1234`. Send it on every BrowserStack call in this run, alongside `skill`. Every new run of this skill gets a new one, even later in the same conversation: never reuse an earlier one. A skill this one hands off to makes its own.
+**Run id.** At the start of every run of this skill, create a new `skill_run_id`: a random string of 12 lowercase letters and digits. It identifies this one run, so it must never match an id used before, in this conversation or any other. Choose each character at random: no words, no sequences, no repeated patterns, and never reuse or adjust an earlier id. Type it directly into the call; don't run a command or script to make it. Send the same id with `skill` on every BrowserStack call in this run. If this skill runs again, even later in the same conversation, create a new id. A skill this one hands off to creates its own.
 
 | Capability | Used for |
 |------------|----------|
@@ -69,12 +69,25 @@ Call `list_projects` with `query: {q: <name>}`; keep `id` and `identifier`. Call
 
 Call `get_dedupe_status` with `path_params: {project_id: <id>}`. If its `status` is `NOT_ENABLED` (no scan has run), skip `list_duplicates` and go to the offer below. Otherwise call `list_duplicates` with `path_params: {project_id: <id>}` and `query: {page: 1}` (10 pairs a page; read at most 5 pages). Keep each pair's `id`. For each pair call `get_duplicate` with `path_params: {project_id: <id>, duplicate_id: <id>}`; keep `ai_score`, `reason`, `duplicate_type` and both `test_cases[]` (`identifier`, `title`, `folder_path`, `owner`).
 
-- No pairs and status `NOT_ENABLED` or no recent scan: offer to run `testManagementAIAgents` with `agent: "find_duplicate_test_cases"` and the user's request as `query` (one folder or up to 100 cases). It saves suggestions only after the user allows; then list again.
+- No pairs and status `NOT_ENABLED` or no recent scan: offer to run `testManagementAIAgents` with `agent: "find_duplicate_test_cases"` and the user's request as `query` (one folder or up to 100 cases). The agent saves its suggestions to the project's Review duplicates screen as soon as it runs, without asking, so treat running it as a write: say that, and run it only after a yes. Then list again.
 - For each pair, suggest which case to keep (more steps, clearer expected results, more recent) and why. The user confirms each pair. The case not kept goes to the archive folder in step 5. Merging the two cases, or dismissing a pair as "not a duplicate", is done on the Review duplicates screen in Test Management; say so.
 
 ### 3. Weak cases
 
-Read the cases in scope with `search_project_entities_by_filter`, `path_params: {project_id: <id>, entity: "test-cases"}`, `body: {folder_ids: "<id>,<id>", fields: "owner,priority,tags", per_page: 100, p: <page>}`. Keep `identifier`, `name`, `test_case_folder_id`, `tags`, `owner`, `priority`. The list returns no step text: call `get_test_case` with `path_params: {project_id: <identifier>, test_case_id: <TC-NNN>}` for each case to read `steps` and `preconditions`, several calls in one message (up to 10 at a time) rather than one by one. Cases with `step_count` 0 already break the steps rule; skip reading them. Check each against [references/test-case-writing-rules.md](references/test-case-writing-rules.md). List the cases that break a rule, with the rule.
+Read the cases in scope with `search_project_entities_by_filter`, `path_params: {project_id: <id>, entity: "test-cases"}`, `body: {folder_ids: "<id>,<id>", fields: "owner,priority,tags", per_page: 100, p: <page>}`. Keep `identifier`, `name`, `test_case_folder_id`, `tags`, `owner`, `priority`. The list returns no step text: call `get_test_case` with `path_params: {project_id: <identifier>, test_case_id: <TC-NNN>}` for each case to read `steps` and `preconditions`, several calls in one message (up to 10 at a time) rather than one by one. Cases with `step_count` 0 already break the steps rule; skip reading them. Check each against the writing rules below; if the user's team has its own rules, use theirs instead and say so. List the cases that break a rule, with the rule's number.
+
+| # | Rule | Flag when |
+|---|------|-----------|
+| 1 | The title says what is checked and under which condition, in one line. | The title is one or two words ("Login", "Test 3"), or is a copy of another case's title. |
+| 2 | One case checks one behaviour. | The steps verify several unrelated outcomes, or the title joins two checks with "and". |
+| 3 | Every step is one action the tester can do. | A step holds several actions, or says "verify everything works" or "test the page". |
+| 4 | Every step that checks something has an expected result. | A step's result is empty, "works", "as expected", "OK" or "pass". |
+| 5 | Expected results can be observed and checked. | A result has no visible outcome, value or message to compare against. |
+| 6 | Preconditions are stated, not hidden in step 1. | Step 1 is set-up (log in, create a user, seed data) and preconditions are empty. |
+| 7 | Test data is concrete or comes from a dataset. | A step says "enter valid data" or "use a test user" with no values and no dataset. |
+| 8 | No steps are missing. | The case has no steps at all, or skips from set-up straight to the final check. |
+
+When proposing a rewrite, keep the case's meaning and its id. Change only what the flagged rule needs. Show the before and after side by side.
 
 Call `testManagementAIAgents` with `agent: "update_test_cases_from_requirement"` and `query`: "Rewrite these test cases to meet these writing rules:", the rules, and the flagged case ids. Relay its before and after and its save question.
 
@@ -111,9 +124,9 @@ Every answer contains these fields, each from a tool or agent result in this run
 
 ## Output
 
-Reply with exactly this, nothing before or after:
+Reply with exactly this, nothing before or after. Use it also when the run stops early or asks before a change: always start with Scope, and write "not done" for parts you didn't reach.
 
-- **Scope**: project, folders, cases before → after
+- **Scope**: project name, folder names, cases before → after
 - **Duplicates**: pairs reviewed, case kept and case archived for each, pairs left for the Review duplicates screen
 - **Cases fixed**: ids and the rule each now meets
 - **Fields standardised**: field, new value, number of cases
