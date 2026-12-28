@@ -10,7 +10,7 @@ The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex and Kiro. It g
 ## What you need
 
 - A BrowserStack account with access to the products whose skills you use, for example [Test Management](https://www.browserstack.com/test-management) for the Test Management skills.
-- One of the supported agents below.
+- Claude Code, Cursor, Codex or Kiro. Install steps for each are under [Install](#install).
 
 ## Skills
 
