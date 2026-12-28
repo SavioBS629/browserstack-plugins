@@ -1,18 +1,22 @@
 # BrowserStack plugin
 
-The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex and Kiro. Ask your agent whether a release is ready to ship, which tests a code change affects, or to log results and tidy your test repository, and it does the work in BrowserStack Test Management for you.
+The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex and Kiro. It gives your agent skills that carry out end-to-end workflows across BrowserStack products: ask in plain language, and the agent does the work in your BrowserStack account.
 
 ## What's included
 
 - **The hosted BrowserStack MCP server** (`https://mcp.browserstack.com/mcp`), which connects the agent to your BrowserStack account. See the [BrowserStack MCP server docs](https://www.browserstack.com/docs/browserstack-mcp-server).
-- **Workflow skills** in [`skills/`](skills/), which teach the agent how to carry out common testing jobs end to end.
+- **Workflow skills** in [`skills/`](skills/), which teach the agent how to carry out common testing jobs end to end. Each skill names the product it works with.
 
 ## What you need
 
-- A BrowserStack account with access to [Test Management](https://www.browserstack.com/test-management).
+- A BrowserStack account with access to the products whose skills you use, for example [Test Management](https://www.browserstack.com/test-management) for the Test Management skills.
 - One of the supported agents below.
 
 ## Skills
+
+Skills are grouped by BrowserStack product. More products are coming.
+
+### Test Management
 
 | Skill | When to use it | Try asking |
 |---|---|---|
@@ -25,12 +29,11 @@ The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex and Kiro. Ask 
 
 ## What the agent can do in your BrowserStack account
 
-The MCP server acts with the permissions of the BrowserStack account you sign in with. Besides reading projects, test cases, plans, runs and results, the skills can:
+The MCP server acts with the permissions of the BrowserStack account you sign in with. Besides reading your data, the skills can:
 
-- **Create** test cases, test runs and test plans.
-- **Change** test cases, test runs and their results.
-- **Move** stale test cases to an archive folder. The skills never delete test cases.
-- **Run BrowserStack AI agents**, for example to select tests for a run or find duplicate test cases. Some agents save their output in your project as soon as they run.
+- **Create and change** items in your account. For example, the Test Management skills create and change test cases, test runs, test plans and results.
+- **Move** items, such as stale test cases to an archive folder. The skills never delete anything.
+- **Run BrowserStack AI agents**, for example to select tests for a run or find duplicate test cases. Some agents save their output in your account as soon as they run.
 
 Every skill shows what it is about to change and waits for your confirmation before it creates, changes or moves anything, or runs an agent that saves its output.
 
