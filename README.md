@@ -1,16 +1,16 @@
 # BrowserStack plugin
 
-The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex and Kiro. It gives your agent skills that carry out end-to-end workflows across BrowserStack products: ask in plain language, and the agent does the work in your BrowserStack account.
+The BrowserStack plugin for AI agents: Claude Code, Cursor, Codex, ChatGPT and Kiro. It gives your agent skills that carry out end-to-end workflows across BrowserStack products: ask in plain language, and the agent does the work in your BrowserStack account.
 
 ## What's included
 
-- **The hosted BrowserStack MCP server** (`https://mcp.browserstack.com/mcp`), which connects the agent to your BrowserStack account. See the [BrowserStack MCP server docs](https://www.browserstack.com/docs/browserstack-mcp-server).
+- **The hosted [BrowserStack MCP server](https://github.com/browserstack/mcp-server)** (`https://mcp.browserstack.com/mcp`), which connects the agent to your BrowserStack account. See the [BrowserStack MCP server docs](https://www.browserstack.com/docs/browserstack-mcp-server).
 - **Workflow skills** in [`skills/`](skills/), which teach the agent how to carry out common testing jobs end to end. Each skill names the product it works with.
 
 ## What you need
 
 - A BrowserStack account with access to the products whose skills you use, for example [Test Management](https://www.browserstack.com/test-management) for the Test Management skills.
-- Claude Code, Cursor, Codex or Kiro. Install steps for each are under [Install](#install).
+- Claude Code, Cursor, Codex, ChatGPT or Kiro. Install steps for each are under [Install](#install).
 
 ## Skills
 
@@ -72,6 +72,17 @@ codex plugin add browserstack@browserstack
 
 Sign in to BrowserStack when prompted, then ask one of the questions in the table above.
 
+### ChatGPT
+
+ChatGPT installs plugins from its Plugins Directory, which takes a plugin as a ZIP upload. To submit this plugin:
+
+1. Download this repository as a ZIP: **Code** > **Download ZIP** on GitHub, or run `git archive --format=zip -o browserstack.zip HEAD` in a clone.
+2. Open [OpenAI Plugins](https://platform.openai.com/plugins) and select **Upload new or existing plugin**. You need to be an owner of your OpenAI organization, or have **Apps Management Write** access.
+3. Upload the ZIP, fix any issues shown under **Metadata & Skills**, and submit it for review.
+4. After approval, select **Publish plugin**.
+
+Then, in the ChatGPT desktop app, open the **Plugins Directory**, add **BrowserStack**, sign in to BrowserStack when prompted, and ask one of the questions in the table above.
+
 ### Kiro
 
 Install the plugin as a power from a copy of this repository:
@@ -85,13 +96,16 @@ Sign in to BrowserStack when prompted, then ask one of the questions in the tabl
 
 ### Other agents
 
-To add only the MCP server, follow the setup steps for your client in the [BrowserStack MCP server docs](https://www.browserstack.com/docs/browserstack-mcp-server).
+For other agents that support plugins, add a plugin the way your agent does it and use this repository's URL: `https://github.com/browserstack/browserstack-plugins`.
 
 ## Update
+
+To keep the plugin up to date, use the command for your agent:
 
 - **Claude Code:** `/plugin marketplace update browserstack`, then update the plugin from `/plugin`.
 - **Cursor:** pull the repository and run the same `rsync` command again, then reload the window.
 - **Codex:** `codex plugin marketplace upgrade browserstack`.
+- **ChatGPT:** upload a ZIP of the new version on [OpenAI Plugins](https://platform.openai.com/plugins) with **Upload plugin to make changes**, then publish it after review. It replaces the previous version.
 - **Kiro:** pull the repository and run the same `kiro-cli powers install` command again.
 
 ## Development
