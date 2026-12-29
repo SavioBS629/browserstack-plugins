@@ -2,7 +2,7 @@
   "name": "browserstack",
   "displayName": "BrowserStack",
   "version": "0.1.0",
-  "description": "Test on real browsers and devices with BrowserStack: workflow skills for Test Management and more, on the hosted BrowserStack MCP server.",
+  "description": "End-to-end BrowserStack workflows for your AI agent, starting with Test Management, on the hosted BrowserStack MCP server.",
   "author": {
     "name": "BrowserStack",
     "email": "support@browserstack.com"
