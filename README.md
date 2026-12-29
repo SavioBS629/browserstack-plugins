@@ -76,7 +76,7 @@ Sign in to BrowserStack when prompted, then ask one of the questions in the tabl
 
 ChatGPT installs plugins from its Plugins Directory, which takes a plugin as a ZIP upload. To submit this plugin:
 
-1. Download [`browserstack-openai.zip`](browserstack-openai.zip) from this repository. It holds only the files OpenAI needs.
+1. Download [`browserstack-plugin.zip`](browserstack-plugin.zip) from this repository. It holds only the files OpenAI needs.
 2. Open [OpenAI Plugins](https://platform.openai.com/plugins) and select **Upload new or existing plugin**. You need to be an owner of your OpenAI organization, or have **Apps Management Write** access.
 3. Upload the ZIP, fix any issues shown under **Metadata & Skills**, and submit it for review.
 4. After approval, select **Publish plugin**.
@@ -126,7 +126,7 @@ evals/mocks/browserstack/         shared mocks built from real results
 templates/skill/                  skill and eval templates to copy
 scripts/validate.cjs              checks the manifests agree and the skills follow the layout
 scripts/sync-version.cjs          keeps one version in every manifest
-browserstack-openai.zip           package for OpenAI's plugin directory (ChatGPT, Codex)
+browserstack-plugin.zip           package for OpenAI's plugin directory (ChatGPT, Codex)
 ```
 
 ### Try your changes
