@@ -18,5 +18,27 @@
     "test reporting",
     "test plans",
     "mcp"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BrowserStack",
+        "shortDescription": "Run end-to-end BrowserStack testing workflows from ChatGPT.",
+        "developerName": "BrowserStack",
+        "websiteURL": "https://www.browserstack.com",
+        "privacyPolicyURL": "https://www.browserstack.com/privacy",
+        "termsOfServiceURL": "https://www.browserstack.com/terms",
+        "logo": "./assets/logo.png"
+      },
+      "auth": {
+        "type": "oauth",
+        "authorizationUrl": "https://mcp.browserstack.com/auth/oauth2/authorize",
+        "tokenUrl": "https://mcp.browserstack.com/auth/oauth2/token",
+        "registrationUrl": "https://mcp.browserstack.com/auth/oauth2/register",
+        "client": {
+          "mode": "dcr"
+        }
+      }
+    }
+  }
 }
